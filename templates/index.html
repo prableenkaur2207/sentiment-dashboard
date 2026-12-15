@@ -21,7 +21,13 @@
       <div class="bar-row"><span>Positive</span><div class="bar"><div id="bar-positive" class="fill positive"></div></div><span id="pct-positive">0%</span></div>
       <div class="bar-row"><span>Neutral</span><div class="bar"><div id="bar-neutral" class="fill neutral"></div></div><span id="pct-neutral">0%</span></div>
       <div class="bar-row"><span>Negative</span><div class="bar"><div id="bar-negative" class="fill negative"></div></div><span id="pct-negative">0%</span></div>
-    </div>
+    </div><div class="dashboard">
+            <h2>Model Performance</h2>
+            <div class="charts">
+                <img src="{{ url_for('static', filename='images/distribution.png') }}" alt="Sentiment distribution">
+                <img src="{{ url_for('static', filename='images/confusion_matrix.png') }}" alt="Confusion matrix">
+            </div>
+        </div>
   </div>
 
   <script src="{{ url_for('static', filename='js/script.js') }}"></script>
