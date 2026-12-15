@@ -1,0 +1,68 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f2f5;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 650px;
+  margin: 40px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+h1 { margin-top: 0; color: #222; }
+.subtitle { color: #666; }
+
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  resize: vertical;
+}
+
+button {
+  margin-top: 12px;
+  padding: 12px 24px;
+  font-size: 16px;
+  background: #3b5bdb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+button:hover { background: #2f4ac0; }
+button:disabled { background: #999; cursor: not-allowed; }
+
+.error { color: #d9480f; min-height: 20px; }
+.hidden { display: none; }
+.result { margin-top: 10px; }
+
+.bar-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 10px 0;
+}
+.bar-row span:first-child { width: 70px; }
+.bar-row span:last-child { width: 55px; text-align: right; }
+
+.bar {
+  flex: 1;
+  height: 18px;
+  background: #e9ecef;
+  border-radius: 9px;
+  overflow: hidden;
+}
+.fill { height: 100%; width: 0; transition: width 0.4s; }
+.fill.positive { background: #2f9e44; }
+.fill.neutral { background: #868e96; }
+.fill.negative { background: #e03131; }
+
+#sentiment-label { text-transform: capitalize; }

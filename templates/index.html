@@ -1,1 +1,29 @@
-<h1>Server works</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sentiment Analysis Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>AI-Powered Sentiment Analysis</h1>
+    <p class="subtitle">Type a review or tweet and see whether it is positive, negative or neutral.</p>
+
+    <textarea id="text-input" rows="5" placeholder="Example: The staff were friendly and the flight was on time!"></textarea>
+    <button id="analyze-btn">Analyze Sentiment</button>
+
+    <p id="error" class="error"></p>
+
+    <div id="result" class="result hidden">
+      <h2>Result: <span id="sentiment-label"></span></h2>
+      <div class="bar-row"><span>Positive</span><div class="bar"><div id="bar-positive" class="fill positive"></div></div><span id="pct-positive">0%</span></div>
+      <div class="bar-row"><span>Neutral</span><div class="bar"><div id="bar-neutral" class="fill neutral"></div></div><span id="pct-neutral">0%</span></div>
+      <div class="bar-row"><span>Negative</span><div class="bar"><div id="bar-negative" class="fill negative"></div></div><span id="pct-negative">0%</span></div>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
