@@ -5,7 +5,7 @@ import pandas as pd
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics import accuracy_score, classification_report, confusion_matrix
 from sklearn.model_selection import train_test_split
-from sklearn.naive_bayes import MultinomialNB
+from sklearn.naive_bayes import ComplementNB
 
 from preprocess import clean_text
 
@@ -30,13 +30,13 @@ X_train, X_test, y_train, y_test = train_test_split(
 print("Training rows:", len(X_train), "| Testing rows:", len(X_test))
 
 # 4. TF-IDF: turn words into numbers
-vectorizer = TfidfVectorizer(ngram_range=(1, 2), min_df=2)
+vectorizer = TfidfVectorizer(ngram_range=(1, 3), min_df=3, sublinear_tf=True)
 X_train_tfidf = vectorizer.fit_transform(X_train)
 X_test_tfidf = vectorizer.transform(X_test)
 print("Number of features:", X_train_tfidf.shape[1])
 
 # 5. Train Naive Bayes
-model = MultinomialNB(alpha=0.1)
+model = ComplementNB(alpha=1.0)
 model.fit(X_train_tfidf, y_train)
 
 # 6. Test it

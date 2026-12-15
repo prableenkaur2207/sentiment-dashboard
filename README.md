@@ -15,7 +15,7 @@ Python, Flask, NLTK, Scikit-learn, Pandas, Matplotlib, HTML, CSS, JavaScript
 [Twitter US Airline Sentiment](https://www.kaggle.com/datasets/crowdflower/twitter-airline-sentiment) from Kaggle (~14,600 tweets). Download `Tweets.csv` and place it in the `data/` folder.
 
 ## Results
-Test accuracy: **76.67%** (80/20 train-test split).
+Test accuracy: **78.34%** (80/20 train-test split).
 
 ## How to Run
 ```bash
