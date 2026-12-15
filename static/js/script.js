@@ -20,7 +20,10 @@ button.addEventListener("click", async () => {
     const response = await fetch("/predict", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ text: text }),
+      body: JSON.stringify({
+         text: text,
+        mode: document.querySelector('input[name="mode"]:checked').value
+     })
     });
     const data = await response.json();
 

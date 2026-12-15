@@ -9,7 +9,12 @@
 <body>
   <div class="container">
     <h1>AI-Powered Sentiment Analysis</h1>
-    <p class="subtitle">Type a review or tweet and see whether it is positive, negative or neutral.</p>
+    <p class="subtitle">Type a review or tweet and see whether it is positive, negative or neutral.</p>       
+        <div class="mode">
+            <label><input type="radio" name="mode" value="tweets" checked> Tweets (3 classes)</label>
+            <label><input type="radio" name="mode" value="reviews"> Reviews (positive / negative)</label>
+        </div>
+
 
     <textarea id="text-input" rows="5" placeholder="Example: The staff were friendly and the flight was on time!"></textarea>
     <button id="analyze-btn">Analyze Sentiment</button>

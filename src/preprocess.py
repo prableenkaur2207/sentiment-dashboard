@@ -18,6 +18,7 @@ _STOP_WORDS = set(stopwords.words("english")) - _KEEP
 def clean_text(text):
     """Turn a raw tweet into a clean string of useful words."""
     text = str(text)
+    text = re.sub(r"<[^>]+>", " ", text)                 # remove HTML tags
     text = text.replace("\u2019", "'")                   # curly apostrophe -> normal
     text = re.sub(r"http\S+|www\.\S+", "", text)         # remove links
 
